@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+workbench.db
+exports/
+*.pyc
+.DS_Store
